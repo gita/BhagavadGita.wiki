@@ -7,3 +7,21 @@ We invite you to join our team! Everyone is welcome to contribute code via pull 
 We grant commit access (which includes full rights to the issue database, such as being able to edit labels) to people who have gained our trust and demonstrated a commitment to Bhagavad Gita.
 
 We communicate primarily over GitHub and on chat channels.
+
+## Contributors needed - 
+
+### Developers
+Backend, frontend, full-stack devs to build the web application.
+Android and iOS devs to build android and iOS apps.
+
+### Designers
+UI and UX designers needed to design the web and mobile apps in order to provide the best possible experience to the user, helping them in reading.
+
+### Product managers
+to manage the cross-functional team. 
+
+### SEO experts
+to optimize the apps for search engine and app store discovery.
+
+and everyone else interested in contributing.
+Suggestions are more than welcome.
