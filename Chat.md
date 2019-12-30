@@ -1,4 +1,4 @@
-## Chatting on Discord
+## Chatting on Slack
 
 The Bhagavad Gita team uses Slack to communicate, which you are invited to join.
 
