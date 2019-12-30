@@ -23,5 +23,6 @@ to manage the cross-functional team.
 ### SEO experts
 to optimize the apps for search engine and app store discovery.
 
-and everyone else interested in contributing.
-Suggestions are more than welcome.
+### Everyone else interested in contributing.
+
+#### Suggestions are more than welcome.
