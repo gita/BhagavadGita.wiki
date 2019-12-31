@@ -13,6 +13,12 @@ Our roadmap covers the broadly the following themes:
 - Tackle a couple of big rocks that push the boundaries of what the apps can do
 - Get the best translations and commentaries that are easy to understand and explain the verses in detail
 
+## Fundamentals
+- :runner: Make Bhagavad Gita web app and mobile apps outstandingly readable. We'll engage and work with our community to get input and guidance, and we need you to keep us honest.
+- Use better translations and commentaries.
+- Add translations and commentaries for more languages.
+- Add additional features to enhance the reading experience of the users.
+
 ## Bhagavad Gita Web App
 Our first goal is to completely revamp the design and architecture of the current Bhagavad Gita web app (accessible at [BhagavadGita.io](https://bhagavadgita.io)) in order to create a more efficient and user-friendly application. This includes redesigning the frontend as well as backend.
 
@@ -40,3 +46,6 @@ Could also explore React Native or Flutter.
 
 ## The Bhagavad Gita Initiative Funding
 Could apply for crowdsourcing to get funding for hosting etc.
+
+# Summary
+These are examples of some of the work we will be focusing on in the next few months. We continuously tune the plan based on feedback and we will provide more detail in each of our [monthly iteration plans](https://github.com/gita/BhagavadGita/wiki/Iteration-Plans). Please follow along and let us know what you think!
