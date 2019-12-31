@@ -1,8 +1,8 @@
 Radhe Radhe 🙏
 
-Welcome to the BhagavadGita wiki!
+Welcome to The Gita Initiative wiki!
 
-We are a team of developers, makers, designers, project managers and entrepreneurs (all of us are devotees of the Supreme Lord Krishna) who are building BhagavadGita on a volunteer basis.
+We are a team of developers, makers, designers, project managers and entrepreneurs (all of us are devotees of the Supreme Lord Krishna) who are building `The Gita Initiative` on a volunteer basis.
 
 If you want to know what we're likely to do in the future, our [roadmap](https://github.com/gita/BhagavadGita/wiki/Roadmap) may be of interest.
 
