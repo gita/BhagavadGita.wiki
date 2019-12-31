@@ -6,7 +6,7 @@ We are a team of developers, makers, designers, project managers and entrepreneu
 
 If you want to know what we're likely to do in the future, our [roadmap](https://github.com/gita/BhagavadGita/wiki/Roadmap) may be of interest.
 
-if you would like to contribute, you are encouraged to start with our [contributor guide](https://github.com/gita/BhagavadGita/wiki/Contributing), which helps onboard new team members.
+if you would like to contribute, you are encouraged to start with our [contributor guide](https://github.com/gita/BhagavadGita/blob/master/CONTRIBUTING.md), which helps onboard new team members.
 
 If you have any questions, please feel free to contact us via our Slack channel.
 
