@@ -13,6 +13,9 @@ In v1, we use plain HTML, CSS and Javascript/jQuery. In v2, we would like to swi
 ### Database
 Currently, we use PostgreSQL for storing the data. Could explore alternatives in v2 (maybe MongoDB etc).
 
+### CI and CD
+To automatically run tests and build, we could use Travis CI. Also, a good idea to add badges to display the successful assembly of the build in the wizard, the test coverage (Codecov), and the documentation (Inch CI).
+
 ## Better and more detailed open-source Translation and Commentary
 We are looking to use good translation and commentary of the Gita from authorized sources. Would need to use an open-source translation/commentary or get a license from an appropriate organization. Please let us know if you know of something similar.
 
