@@ -9,4 +9,4 @@ Notice, we don't want to use Github Issues for general 'how-to' questions. We wi
 [The Gita Initiative Slack workspace](https://join.slack.com/t/thegitainitiative/shared_invite/enQtODc2MzAzNzI5MTIyLTZkMGNlNjM2YWQxMTAzZGEwNjMwMzMyMmMzZmU5ZmUzMjllNWVlODU1MzUwMDgxZTIyOGE5ODM5YzgwZTU4ODI) is a community maintained place for `The Gita Initiative` contributors to help one another and collaborate. This Slack workspace contains many discussion channels.
 
 ## Twitter
-We use the [@TheGitaInitiative](https://twitter.com/TheGitaInitiative) account on twitter for announcements.
+We use the [@GitaByKrishna](https://twitter.com/GitaByKrishna) account on twitter for announcements.
