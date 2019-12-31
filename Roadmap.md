@@ -1,5 +1,17 @@
 # 2020
 We are just getting started with the project, so are still deciding on the functionalities and the technologies to be used. You are more than welcome to provide your suggestions.
+When we execute on our roadmap, we keep learning and our assessment of some of the topics listed changes. As a result, we may add or drop topics as we go.
+
+## Themes
+Our roadmap covers the broadly the following themes:
+
+- Become the best Bhagavad Gita web/mobile app and make the eternal wisdom of the Gita available to the people around the world.
+- Improve the UX and performance of our apps to help the users read more and read often
+- Tackle some of the most wanted and most emotional user features
+- Polishing and a constant trickle of design refreshments
+- Incrementally improve already existing features
+- Tackle a couple of big rocks that push the boundaries of what the apps can do
+- Get the best translations and commentaries that are easy to understand and explain the verses in detail
 
 ## Bhagavad Gita Web App
 Our first goal is to completely revamp the design and architecture of the current Bhagavad Gita web app (accessible at [BhagavadGita.io](https://bhagavadgita.io)) in order to create a more efficient and user-friendly application. This includes redesigning the frontend as well as backend.
