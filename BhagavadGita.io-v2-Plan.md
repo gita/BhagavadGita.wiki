@@ -1,24 +1,40 @@
 Please refer to the [Roadmap](https://github.com/gita/BhagavadGita/wiki/Roadmap) before reading further.
 
 ## Planned Features
+
+
 ### 1. Verse of the day
-👉Every day a new verse is selected and sent to users via email, push notifications etc. Similar to how it is implemented in v1. 
+👉Every day a new verse is selected and sent to users via email, push notifications etc. Similar to how it is implemented in v1.
+
 👉Could rethink the process of selecting verses.
+
 
 ### 2. Full-Text Search
 👉Should be fast and in realtime.
+
 👉Could use something like Algolia.
+
 👉Search by chapter, verse, phrase or person to quickly find what you are looking for.
+
 👉Language independent.
 
+
 ### 3. Verse Page
+
 - Each verse should have - >
+
 👉Sanskrit verse
+
 👉Transliteration of the Sanskrit verse
+
 👉 Word meanings
+
 👉Translation by an authorized source
+
 👉Commentary by an authorized source
+
 👉Audio (See feature 4 for more detail)
+
 
 Actions for each verse page / on selecting a verse on the chapter page -
 👉copy text
