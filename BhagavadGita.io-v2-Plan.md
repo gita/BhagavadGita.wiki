@@ -184,13 +184,13 @@ Actions for each verse page / on selecting a verse on the chapter page -
 
 ## Tech Architecture
 
-**Backend**: Flask
+**Backend**: FastAPI
 
-**Frontend**: NextJS
+**Frontend**: SSR with NextJS (React)
 
 **Mobile Apps(Android and iOS)**: React Native / (Java and Swift) depending on the experience of devs.
 
-**Database**: PostgreSQL
+**Database**: PostgreSQL/MongoDB (Needs to be decided)
 
 **CI/CD**: Github Actions
 
@@ -201,5 +201,3 @@ Actions for each verse page / on selecting a verse on the chapter page -
 **CDN**: Cloudflare
 
 **Unit Testing**: JEST (for JS), unittest (for Python)
-
-**Integration Testing**: Cyprus (for JS)
